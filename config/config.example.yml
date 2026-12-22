@@ -1,0 +1,28 @@
+# Personal modelRoles are added to the installed file only.
+defaultThinkingLevel: auto
+startup:
+  setupWizard: false
+composer:
+  shape: box
+  predictions: false
+models:
+  offline: true
+retry:
+  modelFallback: false
+  fallbackChains:
+    default: []
+    smol: []
+    judge: []
+browser:
+  enabled: false
+  relay: false
+mcp:
+  enableProjectConfig: false
+  shared: false
+skills:
+  enableAgentsUser: false
+  enableAgentsProject: false
+  enableClaudeProject: false
+  enablePiUser: false
+  enablePiProject: false
+disabledProviders: [agents, claude, claude-md, codex, opencode]
